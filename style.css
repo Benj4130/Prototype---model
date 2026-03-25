@@ -1,0 +1,61 @@
+body {
+  font-family: Helvetica, Arial;
+  background: #f4f4f4;
+  text-align: center;
+}
+
+h1 {
+  margin: 30px;
+}
+
+.app {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+}
+
+.model-area {
+  position: relative;
+  width: 350px;
+  height: 500px;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.base {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.layer {
+  position: absolute;
+  pointer-events: none;
+  transition: all 0.3s ease;
+}
+
+.items {
+  width: 300px;
+  text-align: left;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.row img {
+  width: 70px;
+  background: white;
+  padding: 5px;
+  cursor: grab;
+  border: 1px solid #ddd;
+  transition: 0.2s;
+}
+
+.row img:hover {
+  transform: scale(1.05);
+  border-color: black;
+}

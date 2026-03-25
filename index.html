@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Outfit Configurator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Design din model</h1>
+
+    <div class="app">
+      <div class="model-area" id="modelArea">
+        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1" class="base" />
+
+        <img id="top-layer" class="layer" />
+        <img id="pants-layer" class="layer" />
+        <img id="hat-layer" class="layer" />
+      </div>
+
+      <div class="items">
+        <h3>Tops</h3>
+        <div class="row">
+          <img draggable="true" src="https://pngimg.com/uploads/tshirt/tshirt_PNG5450.png" data-type="top" />
+          <img draggable="true" src="https://pngimg.com/uploads/tshirt/tshirt_PNG5448.png" data-type="top" />
+        </div>
+
+        <h3>Pants</h3>
+        <div class="row">
+          <img draggable="true" src="https://pngimg.com/uploads/jeans/jeans_PNG5764.png" data-type="pants" />
+        </div>
+
+        <h3>Hats</h3>
+        <div class="row">
+          <img draggable="true" src="https://pngimg.com/uploads/hat/hat_PNG5703.png" data-type="hat" />
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
